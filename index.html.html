@@ -18,7 +18,7 @@
   .hint { margin: 0 0 34px; color: #a16b7d; font: 14px/1.5 Arial, sans-serif; }
   .envelope-wrap { position: relative; width: min(100%, 420px); height: 290px; margin: 0 auto; perspective: 1100px; }
   .letter {
-    position: absolute; z-index: 2; left: 6%; width: 88%; height: 250px; bottom: 12px;
+    position: absolute; z-index: 2; left: 6%; width: 88%; height: 250px; bottom: -30px;
     border-radius: 7px; overflow: hidden; background: #fffdf9;
     box-shadow: 0 8px 24px #8c536522;
     transform: translateY(75px); transition: transform 1s cubic-bezier(.2,.8,.2,1);
@@ -76,7 +76,7 @@
     .envelope { top: 62px; }
     .flap { top: 62px; height: 132px; }
     .seal { top: 145px; }
-    .letter { height: 220px; }
+    .letter { height: 220px; bottom: -27px; }
     .opened .letter { transform: translateY(-82px); }
   }
   @media (prefers-reduced-motion: reduce) {
